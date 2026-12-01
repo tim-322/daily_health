@@ -20,6 +20,12 @@ h1{font-size:22px;font-weight:650;letter-spacing:-.4px}
 .delta{font-size:12.5px;margin-top:6px}
 .up{color:var(--red)}.down{color:var(--green)}.flat{color:var(--dim)}
 .track{height:8px;background:#20242d;border-radius:99px;overflow:hidden;margin:12px 0 8px}
+.track2{height:6px;background:#20242d;border-radius:99px;overflow:hidden;width:78px}
+.track2>div{height:100%;background:var(--blue);border-radius:99px}
+.sub2{color:#5f6673;font-size:11px;margin-top:2px;line-height:1.5}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.foodtb{table-layout:fixed}
+.fname{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .fill{height:100%;border-radius:99px;background:var(--green);transition:width .4s}
 .fill.warn{background:var(--amber)}.fill.over{background:var(--red)}
 .macro{display:flex;justify-content:space-between;font-size:12.5px;color:var(--dim);margin-bottom:5px}
@@ -91,7 +97,7 @@ a:hover{text-decoration:underline}
 
   <div class="card c4">
     <div class="lbl">三大营养素</div>
-    <div class="macro"><span>蛋白质</span><span><b>33</b> / 152 g</span></div><div class="track" style="margin:0 0 10px"><div class="fill" style="width:22%;background:var(--green)"></div></div><div class="macro"><span>碳水</span><span><b>84</b> / 248 g</span></div><div class="track" style="margin:0 0 10px"><div class="fill" style="width:34%;background:var(--green)"></div></div><div class="macro"><span>脂肪</span><span><b>27</b> / 59 g</span></div><div class="track" style="margin:0 0 10px"><div class="fill" style="width:46%;background:var(--green)"></div></div>
+    <div class="macro"><span>蛋白质</span><span><b>33</b> / 152 g</span></div><div class="track" style="margin:0 0 10px"><div class="fill" style="width:22%;background:var(--red)"></div></div><div class="macro"><span>碳水</span><span><b>84</b> / 248 g</span></div><div class="track" style="margin:0 0 10px"><div class="fill" style="width:34%;background:var(--green)"></div></div><div class="macro"><span>脂肪</span><span><b>27</b> / 59 g</span></div><div class="track" style="margin:0 0 10px"><div class="fill" style="width:46%;background:var(--green)"></div></div>
   </div>
 
   <div class="card c8">
@@ -118,8 +124,8 @@ a:hover{text-decoration:underline}
   </div>
 
   <div class="card c6">
-    <div class="lbl">今日饮食</div>
-    <table><tr><th>时间</th><th>餐次</th><th>食物</th><th style="text-align:right">kcal</th></tr><tr><td style="color:var(--dim)">00:41</td><td><span class="pill">加餐</span></td><td>山药脆片 12g</td><td style="text-align:right">52</td></tr><tr><td style="color:var(--dim)">12:03</td><td><span class="pill">加餐</span></td><td>冰美式570ml</td><td style="text-align:right">12</td></tr><tr><td style="color:var(--dim)">12:34</td><td><span class="pill">午餐</span></td><td>米饭 200g 豉汁鱼块 1块 土豆片 番茄炒蛋小份</td><td style="text-align:right">660</td></tr></table>
+    <div class="lbl">今日食物构成</div>
+    <table class="foodtb"><tr><th style="width:44%">食物</th><th style="width:16%;text-align:right">kcal</th><th style="width:26%">占今日</th><th style="width:14%;text-align:right">比例</th></tr><tr><td class="fname" title="米饭 200g 豉汁鱼块 1块 土豆片 番茄炒蛋小份">米饭 200g 豉汁鱼块 …<div class="sub2">12:34 · 午餐</div></td><td class="num">660</td><td><div class="track2"><div style="width:91%"></div></div></td><td class="num dim">91%</td></tr><tr><td class="fname" title="山药脆片 12g">山药脆片 12g<div class="sub2">00:41 · 加餐</div></td><td class="num">52</td><td><div class="track2"><div style="width:7%"></div></div></td><td class="num dim">7%</td></tr><tr><td class="fname" title="冰美式570ml">冰美式570ml<div class="sub2">12:03 · 加餐</div></td><td class="num">12</td><td><div class="track2"><div style="width:2%"></div></div></td><td class="num dim">2%</td></tr></table><div class="sub2" style="margin-top:10px;line-height:1.85">脂肪主要来自 米饭 25g + 山药脆片 2g<br>蛋白质主要来自 米饭 32g + 冰美式570ml 1g</div>
   </div>
 
   <div class="card c6">
